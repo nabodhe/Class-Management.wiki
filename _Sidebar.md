@@ -1,0 +1,24 @@
+**Table of contents**  
+- [Startpage](Home) 
+- Functionality
+	- [Application functionality](Application%20functionality)  
+	- [Domain Description](Domain%20description)  
+- Solution
+	- [Solution Architecture](Solution%20Architecture)  
+	- [Solution folder structure](Solution%20folder-structure)
+	- [Technology used](Technology%20used)  
+- Running the application  
+	- [Prerequisites](Prerequisites)  
+	- [Building the Docker images](Building%20the%20Docker%20images)  
+	- [Run with Docker Compose](Run%20the%20application%20with%20Docker%20Compose)   
+	- [Run on Kubernetes](Run%20the%20application%20on%20Kubernetes)    
+	- [Run with a Service Mesh](Run%20the%20application%20with%20a%20Service%20Mesh)    
+	- [Testing the application](Testing%20the%20application)  
+	- [Automated Tests](Automated%20tests)
+	- [Resiliency](Resiliency)    
+	- [Logging](Logging)  
+	- [Automatic database creation](Automatic%20database%20creation)    
+	- [Health Monitoring](Health%20monitoring)  
+- Repository  
+	- [Contributing](Contributing)  
+	- [Disclaimer](Disclaimer)  
